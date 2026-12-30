@@ -1,0 +1,32 @@
+{
+  "channelUrl": "https://whatsapp.com/channel/0029Vb9yQtdC6ZvalNjfcF42",
+  "socials": [
+    {
+      "type": "tiktok",
+      "label": "TikTok MySticker",
+      "handle": "@mysticker.web.id",
+      "url": "https://www.tiktok.com/@mysticker.web.id"
+    },
+    {
+      "type": "tiktok",
+      "label": "TikTok Admin 1",
+      "handle": "@bimaputraw436",
+      "url": "https://www.tiktok.com/@bimaputraw436"
+    },
+    {
+      "type": "instagram",
+      "label": "Instagram Admin",
+      "handle": "Instagram Admin Ke 1",
+      "url": "https://www.instagram.com/bimaputra436123"
+    },
+    {
+      "type": "whatsapp",
+      "label": "Saluran WhatsApp",
+      "handle": "Saluran WhatsApp MySticker",
+      "url": "https://whatsapp.com/channel/0029Vb9yQtdC6ZvalNjfcF42"
+    }
+  ],
+  "donation": {
+    "qrisImage": "image/qris.png"
+  }
+}
